@@ -1,0 +1,5 @@
+<svg width="180" height="60" viewBox="0 0 180 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M20 10 Q30 5 45 15 Q60 5 75 15 Q90 5 105 15 Q120 5 135 15 Q150 5 165 15" stroke="#06B6D4" stroke-width="4" stroke-linecap="round"/>
+  <path d="M25 20 Q35 15 50 25 Q65 15 80 25 Q95 15 110 25 Q125 15 140 25 Q155 15 170 25" stroke="#E11D48" stroke-width="3" stroke-linecap="round"/>
+  <text x="12" y="52" fill="#ffffff" font-family="monospace" font-size="28" font-weight="900" letter-spacing="-2">NEMESIS</text>
+</svg>
