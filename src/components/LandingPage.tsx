@@ -190,6 +190,10 @@ const PRICING_PLANS = [
 
 const FAQ_ITEMS = [
   {
+    q: "How can we know Nemesis really maximizes security by cloaking our content?",
+    a: "The more cloaked content you have online, the stronger your defense becomes. Scammers do not usually collect data manually - they run automated agents that scrape everything they can. Those systems pull both normal and cloaked content because they cannot reliably tell the difference. Cloaked data acts like poisoned training input, which degrades model quality and makes cloning attempts less reliable. Even if only part of your public data is cloaked, it still raises attacker cost and friction, and most bots shift to easier targets instead of spending more effort on one person.",
+  },
+  {
     q: "Is cloaking 100% effective?",
     a: "No. There is no guaranteed way to stop every scam on the internet or to fully prevent someone from trying to clone you. But cloaking is a strong protection layer that can reduce the chance of misuse dramatically.",
   },
@@ -208,6 +212,10 @@ const FAQ_ITEMS = [
   {
     q: "How does the workflow work?",
     a: "When you subscribe and your company integrates the API, you get access to Nemesis power. Then you download the Nemesis interface to your device and share your content through this channel to your social accounts. Nemesis cloaks the content and uploads it automatically.",
+  },
+  {
+    q: "How does the API work?",
+    a: "Nemesis is built for real teams, not one-off scripts. You connect it like any other production API, typically from your own backend or integration layer. It can run alongside the cloud you already use (for example Microsoft Azure or AWS), so you can host, observe, and operate it in the same place as the rest of your stack, with the usual tools for keys, access, and day-to-day operations.",
   },
 ];
 

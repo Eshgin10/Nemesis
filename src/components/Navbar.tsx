@@ -12,6 +12,7 @@ const NAV_LINKS = [
   { href: "#implementations", label: "API" },
   { href: "#audience", label: "Audience" },
   { href: "#pricing", label: "Pricing" },
+  { href: "#faq", label: "FAQ" },
 ];
 
 export const Navbar = ({ onAuthClick }: NavbarProps) => {
